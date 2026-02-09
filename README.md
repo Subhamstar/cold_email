@@ -66,7 +66,7 @@ Subject: Opportunity to Collaborate
 
 Hi [Name],
 
-I hope you're doing well. I came across your profile and was impressed by your work at [Company]...
+I hope you are doing well. I came across your profile and was impressed by your work at [Company]...
 
 Best regards,
 [Your Name]
@@ -98,13 +98,5 @@ Feel free to fork this repository and submit a pull request.
 
 📜 License
 This project is licensed under the MIT License.
-
-👤 Author
-Subham Das
-BE CSE Student | AI & Web Enthusiast
-📍 India
-
-⭐ If you like this project, give it a star!
-
-
 ---
+
